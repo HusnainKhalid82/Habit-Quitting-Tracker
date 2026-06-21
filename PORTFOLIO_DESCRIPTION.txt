@@ -1,0 +1,19 @@
+Clean Streak — Habit‑quitting tracker
+
+Clean Streak helps users quit or reduce habits (smoking, sugar, alcohol, social media, etc.) by focusing on supportive, data‑driven tracking. The app records streaks, relapses (with optional reasons), money saved (when provided), and milestones. Key features:
+- Stepped onboarding to add habits with optional cost tracking
+- Live, second‑updating streak counter on the Home screen
+- Calm, non‑judgmental relapse logging that preserves history and resets the streak
+- Stats tab with a calendar heatmap and charts showing relapse reasons
+- Milestones and local notifications for achievements and daily check‑ins
+- Local‑only storage; no backend or third‑party services
+
+Tech stack:
+- SwiftUI (iOS 17+)
+- SwiftData for local persistence
+- Swift Charts for visualizations
+- UserNotifications for reminders and milestone alerts
+
+Privacy: fully on‑device, no external networking or analytics.
+
+Repository: clean, modular SwiftUI views with `#Preview` blocks for rapid UI inspection in Xcode.
